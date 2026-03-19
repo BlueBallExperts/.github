@@ -2,4 +2,4 @@
 
 geography game
 
-![image](./blue_ball_logo.png)
+![image](./img/blue_ball_logo.png)
